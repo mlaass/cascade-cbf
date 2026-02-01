@@ -1,0 +1,18 @@
+[submodule "lib/HighFive"]
+	path = lib/HighFive
+	url = https://github.com/BlueBrain/HighFive.git
+[submodule "lib/pybind11"]
+	path = lib/pybind11
+	url = https://github.com/pybind/pybind11.git
+[submodule "lib/boost-headers-only"]
+	path = lib/boost-headers-only
+	url = https://github.com/scipy/boost-headers-only.git
+[submodule "lib/xxHash"]
+	path = lib/xxHash
+	url = https://github.com/Cyan4973/xxHash.git
+[submodule "lib/tqdm-cpp"]
+	path = lib/tqdm-cpp
+	url = https://github.com/mraggi/tqdm-cpp.git
+[submodule "lib/tqdm.cpp"]
+	path = lib/tqdm.cpp
+	url = https://github.com/tqdm/tqdm.cpp.git
